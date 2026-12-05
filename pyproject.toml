@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
     # _http.py calls the private httpx.Client._transport_for_url; check it before raising the cap.
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
 ]
 
 [project.urls]
